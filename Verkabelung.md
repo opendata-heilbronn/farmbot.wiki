@@ -17,11 +17,11 @@ Z-Achse
 
 # UTM
 
-|UTM Pin    |UTM Wire   |	is connected to	and used for    |                       |
-|:---------:|:--------- |:--------------------------------- |--------------------   |
-|A          |RED        |  +5V  |  Soil sensor              |                       
+|UTM Pin    |UTM Wire   | Angeschlossen an                  |  Verwendung           |
+|:---------:|-----------|-----------------------------------|-----------------------|
+|A          |RED        |  +5V                              |  Soil sensor          |                       
 |B          |BLACK      |  Ground (0V)                      |  Ground               
-|C          |GREEN      |  Pin D63 - Digital-In             |  Tool verification    
+|C          |GREEN      |  Pin D63 (A9) - Digital-In        |  Tool verification    
 |D          |Yellow     |  Pin D59 (A5) - Analog-In         |  Soil sensor         
 |E          |BLUE       |  Your choice                      |  Anything you want    
 |F          |GREY       |  Your choice                      |  Anything you want    
@@ -49,6 +49,6 @@ Z-Achse
 
 Da wir  kein zweites Netzteil für den Pi am Frambot verwenden haben wir uns für einen kleinen 2A Stepdown entschieden der Aus den 12V des Farmbot Netzteiles Die 5V für den Pi macht.
 
-## Wichtige Pinouts
-### RAMPS
+# Weitere Wichtige Pinouts
+## RAMPS
 ![](http://domoticx.com/wp-content/uploads/RAMPS-Shield-1.4-overzicht-connectors.png)
