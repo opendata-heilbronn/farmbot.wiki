@@ -48,3 +48,7 @@ Z-Achse
 ## Raspberry Pi Versorgung
 
 Da wir  kein zweites Netzteil für den Pi am Frambot verwenden haben wir uns für einen kleinen 2A Stepdown entschieden der Aus den 12V des Farmbot Netzteiles Die 5V für den Pi macht.
+
+## Wichtige Pinouts
+### RAMPS
+![](http://domoticx.com/wp-content/uploads/RAMPS-Shield-1.4-overzicht-connectors.png)
