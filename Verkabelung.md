@@ -1,3 +1,4 @@
+![](https://github.com/opendata-heilbronn/farmbot/blob/master/Dokumentation/Farmbot%20RAMPS%20Pinout.png)
 ## Endstops (Verkabelung und Position)
 [Bilder von Farmbot Prototype mit makierung welcher Endstop wo]
 
