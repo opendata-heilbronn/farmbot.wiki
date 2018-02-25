@@ -24,7 +24,7 @@ Z-Achse
 |B          |BLACK      |  Ground (0V)                      |  Ground               
 |C          |GREEN      |  Pin D63 (A9) - Digital-In        |  Tool verification    
 |D          |Yellow     |  Pin D59 (A5) - Analog-In         |  Soil sensor         
-|E          |BLUE       |  Your choice                      |  Anything you want    
+|E          |BLUE       |  Pin D64 (A10) - Digital-In       |  Anything you want    
 |F          |GREY       |  Your choice                      |  Anything you want    
 |G          |BROWN      |  Your choice                      |  Anything you want    
 |H          |WHITE      |  Your choice                      |  Anything you want    
