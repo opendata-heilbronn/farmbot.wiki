@@ -8,7 +8,7 @@ TODO
 ## BUGA
 TODO
 
-# 3D Modelle Famrbot (evtl. Buga falls von Buga okay)
+# 3D Modelle Famrbot (Buga)
 TODO
 
 # Notausschaltung 
