@@ -32,9 +32,9 @@ Z-Achse
 |J          |PINK       |  Your choice                      |  Anything you want    
 |K          |           |  Your choice                      |  Anything you want    
 |L          |           |  Your choice                      |  Anything you want   
-|1          |           |  Schlauch                         |                       
-|2          |           |  Schlauch
-|3          |           |  Schlauch
+|1          | 1         |  Schlauch                         |  Vacumpumpe                     
+|2          | 2         |  Schlauch                         |  Nicht genutzt
+|3          | 3         |  Schlauch                         |  Wasserpumpe
 
 ![UTM](https://github.com/opendata-heilbronn/farmbot/blob/master/Dokumentation/UTM.jpg)
 
