@@ -17,4 +17,6 @@ Es werden zwei 12V 45Ah Bleiakkus aufgestellt.
 Zusätzlich zu den Bleiakkus wird ein Netzteil im Schaltschrank verbaut, um auch bei längeren Perioden ohne Sonne den Betrieb weiter führen können. Dieses wird über eine Diode auf den 12V-Bus (nach dem Trennrelais) gekoppelt, falls die Akkus wegen Unterspannung getrennt werden, werden die Verbraucher über die Diode weiter vom Netzteil versorgt.
 
 ### Blockdiagramm
-[[stromverteilung.png]]
+
+[[[stromverteilung.png]]](https://github.com/opendata-heilbronn/farmbot/wiki/stromverteilung.png)
+
