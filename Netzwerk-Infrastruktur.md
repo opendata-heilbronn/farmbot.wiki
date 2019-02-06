@@ -13,17 +13,17 @@ Der Plan ist, alle vorhandenen Internetverbindungen per Failover / Load Balancer
 ### Buga-WLAN
 Während der Laufzeit der Buga wird es voraussichtlich WLAN vor Ort geben. Sicherheit (getrenntes verschlüsseltes Netz für Aussteller?), Ausfallsicherheit und Bandbreite sind aber unklar.
 
-### UMTS
-Als Notfall-Uplink ist aktuell ein UMTS-Stick mit O2 Free Vertrag im Einsatz (1MBit/s unbegrenzt), was aber knapp wird, sobald wir mehr als nur Sensordaten zu übertragen haben.
+### Mobilfunk
+Als Notfall-Uplink ist aktuell ein LTE-Router mit O2 Free Vertrag im Einsatz (1MBit/s unbegrenzt), was aber knapp wird, sobald wir mehr als nur Sensordaten zu übertragen haben.
 
 ### Richtfunk
-Aktueller Plan ist, eine Richtfunkstrecke zum Cowo aufzubauen. Zum direkten Sichtkontakt vom Cowo zum Buga-Container ist allerdings knapp der Neckarturm im Weg und es war daher nicht möglich, eine direkte Verbindung mit den Richtfunk-APs (Ubiquiti NanoStation AC loco) herzustellen. Eventuell muss auf den Silos hinterm Buga-Gelände eine Relaisstation aufgebaut werden.
+Aktueller Plan ist, eine Richtfunkstrecke aufzubauen. Zum direkten Sichtkontakt vom Cowo zum Buga-Container ist allerdings knapp der Neckarturm im Weg und es war daher nicht möglich, eine direkte Verbindung mit den Richtfunk-APs (Ubiquiti NanoStation AC loco) herzustellen. Es muss auf den Silos hinterm Buga-Gelände eine Relaisstation aufgebaut werden, der Uplink geht vorerst Richtung @crexodon, wegen des anstehenden Umzugs des CFHN
 
 ## VPN
-Es werden voraussichtlich Dienste auf Servern im Cowo benötigt. Das soll über einen VPN-Tunnel passieren. Damit Gäste im Cowo nicht in kritischen Buga-Komponenten herumwühlen können, sollten nur bestimmte Server per Firewall vom Cowo-Netz ins Buga-Netz geroutet werden.
+Es werden Dienste auf Servern im Cowo benötigt. Das passiert über einen VPN-Tunnel. Zugriff zwischen Cowo und Buga wird transparent durch den VPN geroutet.
 
 ## IPs
-Geräte, die direkt angesprochen werden sollen, bekommen feste IPs, andere Geräte per DHCP.
+Geräte, die direkt angesprochen werden sollen, bekommen feste IPs (bzw. im Idealfall per statischem DHCP-Lease), andere Geräte automatisch per DHCP.
 
 IP-Range auf der Buga ist `192.168.11.0/24`.
 
