@@ -13,6 +13,33 @@ Der Laderegler ist ein Victron SmartSolar MPPT 100/15. Der Kommunikationsausgang
 Es werden zwei 12V 45Ah Bleiakkus aufgestellt.
 
 ## Stromverteilung
+
+### Licht
+Phase L3
+RCD 5-6
+Finder Relais 1  ContsinerSeite Theke
+Finder Relais 2 Contsiner Seite Durchgang
+
+### Theke
+L1
+Sicherung B16 Platz 10
+
+### Steckdosen
+
+####Seite Theke
+L1
+Sicherung B16
+
+#### Seite Durchgang
+L2 
+Sicherung B16
+
+### Rolltor
+
+L3 
+ohne RCD
+
+
 ### Netzteil
 Zusätzlich zu den Bleiakkus wird ein Netzteil im Schaltschrank verbaut, um auch bei längeren Perioden ohne Sonne den Betrieb weiter führen können. Dieses wird über eine Diode auf den 12V-Bus (nach dem Trennrelais) gekoppelt, falls die Akkus wegen Unterspannung getrennt werden, werden die Verbraucher über die Diode weiter vom Netzteil versorgt.
 
