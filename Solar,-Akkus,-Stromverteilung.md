@@ -17,8 +17,9 @@ Es werden zwei 12V 45Ah Bleiakkus aufgestellt.
 ### Licht
 Phase L3
 RCD 5-6
-Finder Relais 1  ContsinerSeite Theke
-Finder Relais 2 Contsiner Seite Durchgang
+Finder Relais 1  ContsinerSeite Theke Gelbe Ader +
+Finder Relais 2 Contsiner Seite Durchgang Weiße Ader +
+Schwarz Gemeinsame Maße
 
 ### Theke
 L1
