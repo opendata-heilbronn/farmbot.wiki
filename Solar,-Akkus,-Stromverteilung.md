@@ -46,4 +46,4 @@ Zusätzlich zu den Bleiakkus wird ein Netzteil im Schaltschrank verbaut, um auch
 | Seite Farmbot | #1 | Gelb |
 | Seite Durchgang | #2 | Weiß |
 
-Schwarz: Gemeinsame Maße
+Schwarz: Gemeinsame Masse
