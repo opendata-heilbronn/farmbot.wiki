@@ -41,8 +41,9 @@ IP-Range auf der Buga ist `192.168.11.0/24`.
 |192.168.11.1||TP-Link Router|HTTP/80, SSH/22|
 |192.168.11.10|buga-pi|Buga-Pi|SSH/22, Influx/8086, Influx-Management/8080, HASS/8123, NodeRED/9000|
 |192.168.11.11||Solarregler TTL-Ethernet|HTTP/80, TCP-Serial/20108|
-|192.168.11.12?||NUC||
+|192.168.11.12||NUC||
 |192.168.11.13||MySensor Gateway|MQTT Client|
+|192.168.11.20-27||Monitorwand||
 
 ## MAC-Export
 Die verbundenen MAC-Addressen unter `/tmp/dhcp.leases` werden per Symlink in den Document Root gelinkt.
