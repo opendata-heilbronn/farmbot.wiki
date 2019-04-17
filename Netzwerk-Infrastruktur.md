@@ -43,7 +43,7 @@ IP-Range auf der Buga ist `192.168.11.0/24`.
 |192.168.11.11||Solarregler TTL-Ethernet|HTTP/80, TCP-Serial/20108|
 |192.168.11.12||NUC||
 |192.168.11.13||MySensor Gateway|MQTT Client|
-|192.168.11.20-27||Monitorwand||
+|192.168.11.20-26||Monitorwand||
 
 ## MAC-Export
 Die verbundenen MAC-Addressen unter `/tmp/dhcp.leases` werden per Symlink in den Document Root gelinkt.
