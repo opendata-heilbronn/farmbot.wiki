@@ -41,7 +41,7 @@ IP-Range auf der Buga ist `192.168.11.0/24`.
 |192.168.11.1||TP-Link Router|HTTP/80, SSH/22|
 |192.168.11.10|buga-pi|Buga-Pi|SSH/22, Portainer/9000|
 |192.168.11.11||Solarregler TTL-Ethernet|HTTP/80, TCP-Serial/20108|
-|192.168.11.12|buga-nuc|NUC|SSH/22, Videowand-HTTP/80, FarmBot/3000, Grafana/5000, InfluxDB-UI/8080, InfluxDB/8086, HomeAssistant/8123, Portainer/9000|
+|192.168.11.12|buga-nuc|NUC|SSH/22, FarmBot/3000, Grafana/5000, InfluxDB-UI/8080, InfluxDB/8086, HomeAssistant/8123, Videowand-HTTP/8888, Portainer/9000|
 |192.168.11.13||MySensor Gateway|MQTT Client|
 |192.168.11.20-26||Monitorwand||
 
