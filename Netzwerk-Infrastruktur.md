@@ -11,8 +11,8 @@ Dieser soll folgende Aufgaben übernehmen:
 ## Internet
 Der Plan ist, alle vorhandenen Internetverbindungen per Failover / Load Balancer zu aggregieren um Bandbreite und Uptime möglichst hoch zu halten.
 
-### Buga-WLAN
-Während der Laufzeit der Buga wird es voraussichtlich WLAN vor Ort geben. Sicherheit (getrenntes verschlüsseltes Netz für Aussteller?), Ausfallsicherheit und Bandbreite sind aber unklar.
+### Buga-LTE
+Von der BUGA ist ein LTE-Router incl. SIM-Karte im Einsatz.
 
 ### Mobilfunk
 Als Notfall-Uplink ist aktuell ein LTE-Router mit O2 Free Vertrag im Einsatz (1MBit/s unbegrenzt), was aber knapp wird, sobald wir mehr als nur Sensordaten zu übertragen haben.
@@ -39,9 +39,9 @@ IP-Range auf der Buga ist `192.168.11.0/24`.
 | IP | Hostname | Gerät | Services |
 |---|---|---|---|
 |192.168.11.1||TP-Link Router|HTTP/80, SSH/22|
-|192.168.11.10|buga-pi|Buga-Pi|SSH/22, Influx/8086, Influx-Management/8080, HASS/8123, NodeRED/9000|
+|192.168.11.10|buga-pi|Buga-Pi|SSH/22, Portainer/9000|
 |192.168.11.11||Solarregler TTL-Ethernet|HTTP/80, TCP-Serial/20108|
-|192.168.11.12||NUC||
+|192.168.11.12|buga-nuc|NUC|SSH/22, Videowand-HTTP/80, FarmBot/3000, Grafana/5000, InfluxDB-UI/8080, InfluxDB/8086, HomeAssistant/8123, Portainer/9000|
 |192.168.11.13||MySensor Gateway|MQTT Client|
 |192.168.11.20-26||Monitorwand||
 
