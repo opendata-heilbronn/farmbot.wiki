@@ -1,7 +1,7 @@
 ## Hardware
 Es ist aktuell ein TP-Link-Router mit OpenWRT auf der Buga im Einsatz.
 Dieser soll folgende Aufgaben übernehmen:
-- OpenVPN-Client für Zugriff auf Cowo-Dienste
+- OpenVPN-Client für Zugriff auf CFHN-Dienste
 - DNS-Server
 - DHCP-Server
 - WAN Load-Balance / Failover
@@ -9,7 +9,7 @@ Dieser soll folgende Aufgaben übernehmen:
 - MAC-Export für Presence
 
 ## Internet
-Der Plan ist, alle vorhandenen Internetverbindungen per Failover / Load Balancer zu aggregieren um Bandbreite und Uptime möglichst hoch zu halten.
+Alle vorhandenen Internetverbindungen werden per Failover / Load Balancer aggregiert, um Bandbreite und Uptime möglichst hoch zu halten.
 
 ### Buga-LTE
 Von der BUGA ist ein LTE-Router incl. SIM-Karte im Einsatz.
@@ -18,13 +18,13 @@ Von der BUGA ist ein LTE-Router incl. SIM-Karte im Einsatz.
 Als Notfall-Uplink ist aktuell ein LTE-Router mit O2 Free Vertrag im Einsatz (1MBit/s unbegrenzt), was aber knapp wird, sobald wir mehr als nur Sensordaten zu übertragen haben.
 
 ### Richtfunk
-Aktueller Plan ist, eine Richtfunkstrecke aufzubauen. Zum direkten Sichtkontakt vom Cowo zum Buga-Container ist allerdings knapp der Neckarturm im Weg und es war daher nicht möglich, eine direkte Verbindung mit den Richtfunk-APs (Ubiquiti NanoStation AC loco) herzustellen. Es muss auf den Silos hinterm Buga-Gelände eine Relaisstation aufgebaut werden, der Uplink geht vorerst Richtung @crexodon, wegen des anstehenden Umzugs des CFHN
+Aktueller Plan ist, eine Richtfunkstrecke aufzubauen. Zum direkten Sichtkontakt vom Cowo zum Buga-Container ist allerdings knapp der Neckarturm im Weg und es war daher nicht möglich, eine direkte Verbindung mit den Richtfunk-APs (Ubiquiti NanoStation AC loco) herzustellen. Es muss auf den Silos hinterm Buga-Gelände eine Relaisstation aufgebaut werden, der Uplink geht vorerst Richtung @crexodon, wegen des anstehenden Umzugs des CFHN.
 
 ## VPN
-Es werden Dienste auf Servern im Cowo benötigt. Das passiert über einen VPN-Tunnel. Zugriff zwischen Cowo und Buga wird transparent durch den VPN geroutet.
+Es werden Dienste auf CFHN-Servern benötigt. Das passiert über einen VPN-Tunnel. Zugriff zwischen CFHN-Server, MSE, Cowo und Buga wird durch den VPN geroutet.
 
 ## IPs
-Geräte, die direkt angesprochen werden sollen, bekommen feste IPs (bzw. im Idealfall per statischem DHCP-Lease), andere Geräte automatisch per DHCP.
+Geräte, die direkt angesprochen werden sollen, bekommen feste IPs (bzw. im Idealfall per statischem DHCP-Lease), andere Geräte dynamisch per DHCP.
 
 IP-Range auf der Buga ist `192.168.11.0/24`.
 
@@ -46,6 +46,6 @@ IP-Range auf der Buga ist `192.168.11.0/24`.
 |192.168.11.20-26||Monitorwand||
 
 ## MAC-Export
-Die verbundenen MAC-Addressen unter `/tmp/dhcp.leases` werden per Symlink in den Document Root gelinkt.
+Die verbundenen MAC-Addressen unter `/tmp/dhcp.leases` werden per Symlink in den Document Root gelinkt, um die aktuell verbundenen Geräte tracken zu können.
 
 `ln -s /tmp/dhcp.leases /www/dhcp.txt`
